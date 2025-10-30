@@ -1,6 +1,6 @@
 /*NAME:FAITH NZEMBI
 REG NO:CT101/G/22641/24
-DESCRIPTION:
+DESCRIPTION: A PROGRAM TO COMPUTE 1D ARRAY-WEEKLY REVENUE TRACKER
 */
 #include<stdio.h>
 int main(){
@@ -24,3 +24,4 @@ int main(){
 
     return 0;
 }
+
